@@ -1,0 +1,82 @@
+.profiles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px;
+}
+
+.profile-card {
+  padding: 35px 25px;
+  border-radius: 28px;
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  transition: 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    #c084fc,
+    #ec4899
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  pointer-events: none;
+}
+
+.profile-card:hover::before {
+  opacity: 1;
+}
+
+.profile-card:hover {
+  transform: translateY(-10px);
+}
+
+.profile-icon {
+  width: 80px;
+  height: 80px;
+  margin: auto;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: rgba(192,132,252,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: #c084fc;
+  position: relative;
+  z-index: 2;
+}
+
+.profile-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 2;
+}
+
+.profile-card p {
+  color: #d1d5db;
+  font-size: 0.95rem;
+  position: relative;
+  z-index: 2;
+}
+
+.profile-card:hover {
+  box-shadow:
+    0 0 25px rgba(192,132,252,0.15);
+}

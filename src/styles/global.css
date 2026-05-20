@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f0f1a;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: linear-gradient(90deg, #c084fc, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Reusable Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Section Spacing */
+section {
+  padding: 100px 0;
+}
+
+/* Glass Effect */
+.glass {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Buttons */
+.primary-btn {
+  padding: 14px 32px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  transform: scale(1.05);
+}
+
+.secondary-btn {
+  padding: 14px 32px;
+  border-radius: 12px;
+  border: 1px solid #c084fc;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.secondary-btn:hover {
+  background: rgba(192,132,252,0.2);
+}
+
+/* Accessibility Requirement */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+#tsparticles {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+}
+
+section {
+  position: relative;
+  z-index: 2;
+}
+
+.section-title {
+  position: relative;
+  z-index: 5;
+}
+.section-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 60px;
+  font-weight: 700;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.glass {
+  position: relative;
+  z-index: 2;
+}
+
+.border-glow {
+  position: relative;
+  overflow: hidden;
+}

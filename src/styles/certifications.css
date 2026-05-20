@@ -1,0 +1,49 @@
+.certification-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 35px;
+}
+
+.certification-card {
+  position: relative;
+  padding: 40px;
+  border-radius: 28px;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.certification-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 28px;
+  background: linear-gradient(
+    135deg,
+    #c084fc,
+    #ec4899
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.certification-card:hover {
+  transform: translateY(-10px);
+}
+
+.certification-card h3 {
+  color: #f3f4f6;
+  line-height: 1.9;
+  font-size: 1.1rem;
+  position: relative;
+  z-index: 2;
+}
+
+.certification-card:hover {
+  box-shadow:
+    0 0 30px rgba(192,132,252,0.12);
+}

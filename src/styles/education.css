@@ -1,0 +1,74 @@
+.education-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.education-card {
+  padding: 40px;
+  border-radius: 28px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.education-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    #c084fc,
+    #ec4899
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  pointer-events: none;
+}
+
+.education-card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 0 30px rgba(192,132,252,0.12);
+}
+
+.education-year {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #c084fc;
+  font-weight: 600;
+}
+
+.education-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.education-card h4 {
+  color: #d1d5db;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.education-card p {
+  color: #9ca3af;
+}
+
+@media screen and (max-width: 768px) {
+
+  .education-card {
+    padding: 30px;
+  }
+
+}
